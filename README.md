@@ -1,5 +1,7 @@
 # DUSKLINE 暮線：第七封鎖區
 
+[正式遊戲網址](https://carsonlau131211.github.io/duskline-sector07/) · [GitHub 發行庫](https://github.com/carsonlau131211/duskline-sector07)
+
 在第七封鎖區，第一天從 16:20 開始。先去街口的黃棘超市找水和食物。19:00 警報響起，夜魔會追上步行的倖存者；找一條樓梯上屋頂，或撤回據點架設防禦。06:30 天亮，夜魔退去，部分物資補回。完整的一晝夜約七分鐘。
 
 ## 開始遊玩
@@ -22,6 +24,6 @@
 
 ## 重新部署到 GitHub Pages
 
-解壓縮備份，把 `index.html` 與空白的 `.nojekyll` 放在目標儲存庫 `main` 分支根目錄（不要連同外層資料夾上傳）。開啟 **Settings → Pages → Build and deployment**，選擇 **Deploy from a branch → main → /(root)** 並儲存。待部署完成，從 Pages 設定開啟正式網址。無需 npm、外部 CDN、伺服器或環境變數。備份內沒有任何個人存檔。
+解壓縮備份，把 `index.html` 與空白的 `.nojekyll` 放在目標儲存庫 `main` 分支根目錄（不要連同外層資料夾上傳）。開啟 **Settings → Pages → Build and deployment**，選擇 **Deploy from a branch → main → /(root)** 並儲存。待部署完成，從 Pages 設定開啟正式網址。本作現有發行庫已啟用 `gh-pages` 分支的 `/(root)`；若更新原站，請把同一份檔案推送至該分支。無需 npm、外部 CDN、伺服器或環境變數。備份內沒有任何個人存檔。
 
 遊戲使用 Three.js、PeerJS、Lucide 圖示、Anton 與 Barlow Condensed 字型。套件授權文字內嵌於 `index.html` 的 `third-party-notices` 區段。場景和玩法為本作編寫，封面為原創生成插畫，非遊戲內即時截圖。音效由 Web Audio API 在裝置上合成。
